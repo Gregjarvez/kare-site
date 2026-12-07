@@ -13,6 +13,7 @@ export function SiteFooter() {
         <nav aria-label="Footer">
           <Link to="/support">Support</Link>
           <Link to="/privacy">Privacy policy</Link>
+          <Link to="/terms">Terms</Link>
           <a href={`mailto:${CONTACT_EMAIL}`}>Write to us</a>
         </nav>
         <p className="footer-note">

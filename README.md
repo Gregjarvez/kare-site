@@ -1,6 +1,6 @@
 # kare-site
 
-Kare's public website: the home page, `/privacy/` and `/support/`.
+Kare's public website: the home page, `/privacy/`, `/support/` and `/terms/`.
 
 React with React Router in framework mode, prerendered to static HTML at build time (`ssr: false` with `prerender`
 in `react-router.config.ts`).
